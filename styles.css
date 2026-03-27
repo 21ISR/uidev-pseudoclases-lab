@@ -1,8 +1,67 @@
-body {
+body{
     font-family: Arial, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    margin-top: 50px;
+    gap: 30px;
+    margin-top: 65px;
 }
+
+
+
+button{ 
+    padding: 8px 13px;
+    color:#ffffff;
+    background: #3498db; 
+    border: none;
+}
+
+
+
+button:hover {background: #2980b9;}
+button:active {background: #1c5985;}
+
+
+
+input{
+    padding: 8px;
+    border: 1px solid #c9c9c9;
+}
+
+
+
+input:focus{
+    border-color: #3498db; 
+    outline: none; 
+}
+
+
+
+input:disabled{
+  background: #ffffff;
+  color: #adadad;
+  cursor: not-allowed;
+}
+
+
+
+input[type="checker"] {accent-color: #788aad;}
+
+
+
+input[type="checker"]:checked + label{
+  color: #0ea835;
+  font-weight: bold;
+}
+
+
+
+a:link {color: #3196da; text-decoration: none;}   
+a:visited {color: #12cc40;}   
+a:hover {color: #2b98e0;}   
+a:active {color: #084977;}   
+
+
+
+li:nth-child(odd){background-color: #ac12a4;}
+li:nth-child(even){background-color: #0c2d88;}
